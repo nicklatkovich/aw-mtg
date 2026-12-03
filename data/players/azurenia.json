@@ -2,8 +2,9 @@
   "guid": "2c52b58c-ecae-40a7-b4d8-77f1a9d0cc2f",
   "id": "azurenia",
   "display_name": "Novikov Valentine",
-  "color_stats": {"U":1,"R":0.8702141466580148,"G":0.7793640493186249,"W":0.35756002595717096,"B":0.8864373783257627},
+  "color_stats": {"U":1,"R":0.8718770019218455,"G":0.782190903267137,"W":0.3529788597053174,"B":0.8750800768737992},
   "recent_events": [
+    {"id":519605,"name":"Daily | Pauper (02.12.26)","date":"2026-12-02","format":"pauper","points":3,"rank":[13,15],"deck":{"archetype":"Temur Rogue","colors":"URG","type":null},"match_record":"1-2-0","game_record":"4-4-0"},
     {"id":514324,"name":"Daily | Pauper (25.11.26)","date":"2026-11-25","format":"pauper","points":9,"rank":[3,15],"deck":{"archetype":"Temur Rogue","colors":"URG","type":null},"match_record":"3-1-0","game_record":"7-4-0"},
     {"id":507854,"name":"Daily | Pauper (18.11.26)","date":"2026-11-18","format":"pauper","points":1,"rank":[14,15],"deck":{"archetype":"Temur Rogue","colors":"URG","type":null},"match_record":"0-1-1","game_record":"2-3-0"},
     {"id":454550,"name":"Summer League 2026 | Modern #8/8","date":"2026-08-23","format":"modern","points":3,"rank":[9,10],"match_record":"1-3-0","game_record":"4-7-0"},
@@ -147,8 +148,8 @@
     {"id":216938,"date":"2024-12-26","format":"pioneer","points":6,"rank":[7,15]},
     {"id":136905,"date":"2024-08-29","format":"pioneer","points":3,"rank":[12,14]}
   ],
-  "events_count": 142,
-  "match_played": 536,
-  "match_wins": 295,
-  "favorite_format": ["pauper", 0.4647887323943662]
+  "events_count": 143,
+  "match_played": 539,
+  "match_wins": 296,
+  "favorite_format": ["pauper", 0.46853146853146854]
 }

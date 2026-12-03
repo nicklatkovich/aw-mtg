@@ -1,5 +1,6 @@
 [
   {"id":519613,"format":"pioneer","date":"2026-12-03","name":"Daily | Pioneer (03.12.26)","players_count":5,"winner":{"player":{"display_name":"Chuyanau Dzianis","id":"anklden"},"deck":{"archetype":"Boros Ponza","colors":"WR","type":null}}},
+  {"id":519605,"format":"pauper","date":"2026-12-02","name":"Daily | Pauper (02.12.26)","players_count":15,"winner":{"player":{"display_name":"Martseniuk Maksim","id":"qvertion"},"deck":{"archetype":"Golgari Spy Combo","colors":"BG","type":"Combo"}}},
   {"id":515214,"format":"pioneer","date":"2026-11-26","name":"Daily | Pioneer (26.11.26)","players_count":8,"winner":{"player":{"display_name":"Chuyanau Dzianis","id":"anklden"},"deck":{"archetype":"Boros Ponza","colors":"WR","type":null}}},
   {"id":514324,"format":"pauper","date":"2026-11-25","name":"Daily | Pauper (25.11.26)","players_count":15,"winner":{"player":{"display_name":"Burankou Aliaksei","id":"burial63"},"deck":{"archetype":"Mono-Green Elves","colors":"G","type":null}}},
   {"id":507854,"format":"pauper","date":"2026-11-18","name":"Daily | Pauper (18.11.26)","players_count":15,"winner":{"player":{"display_name":"Guretsky Andrey","id":"andreyg"},"deck":{"archetype":"Dimir Faeries","colors":"UB","type":"Tempo"}}},
