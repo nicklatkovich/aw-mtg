@@ -364,6 +364,7 @@ export const ARCHETYPES = {
   'Gruul Storm': ['RG', DeckType.COMBO],
   'Gruul Goblins': ['RG', DeckType.AGGRO],
   'Gruul Atarka': ['RG', DeckType.AGGRO],
+  'Gruul Delirium': ['RG', DeckType.AGGRO],
   // G
   'Mono-Green Devotion': ['G', DeckType.COMBO],
   'Mono-Green Elves': 'G',

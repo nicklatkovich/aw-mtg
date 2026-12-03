@@ -3,6 +3,41 @@ import { Tournament } from '../data.types';
 
 export const _2026_pioneer: Tournament[] = [
   {
+    id: 519613,
+    format: Format.PIONEER,
+    name: 'Daily | Pioneer (03.12.26)',
+    date: '2026-12-03',
+    standings: [
+      { player: 'AnklDen', rank: 1, deck: 'Boros Ponza', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '6-3-0', tgw: 66.67 },
+      { player: 'BRV', rank: 2, deck: 'Gruul Delirium', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-4-0', tgw: 63.64 },
+      { player: 'NickLatkovich', rank: 3, deck: 'Izzet Creativity', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '4-4-0' },
+      { player: 'Tamplier007333', rank: 4, deck: 'Mono-Red Aggro', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: 'diuzhev', rank: 5, deck: 'Azorius Control', points: 0, mp: 4, mw: 0, match_record: '0-4-0', game_record: '2-8-0' },
+    ],
+    rounds: [
+      [
+        { players: ['AnklDen', 'diuzhev'], winner: 1, record: '2-0-0' },
+        { players: ['NickLatkovich', 'BRV'], winner: 2, record: '2-0-0' },
+      ],
+      [
+        { players: ['AnklDen', 'NickLatkovich'], winner: 1, record: '2-0-0' },
+        { players: ['BRV', 'Tamplier007333'], winner: 1, record: '2-1-0' },
+      ],
+      [
+        { players: ['BRV', 'AnklDen'], winner: 2, record: '2-1-0' },
+        { players: ['diuzhev', 'Tamplier007333'], winner: 2, record: '2-1-0' },
+      ],
+      [
+        { players: ['BRV', 'diuzhev'], winner: 1, record: '2-1-0' },
+        { players: ['NickLatkovich', 'Tamplier007333'], winner: 1, record: '2-0-0' },
+      ],
+      [
+        { players: ['AnklDen', 'Tamplier007333'], winner: 2, record: '2-0-0' },
+        { players: ['diuzhev', 'NickLatkovich'], winner: 2, record: '2-0-0' },
+      ],
+    ],
+  },
+  {
     id: 515214,
     format: Format.PIONEER,
     name: 'Daily | Pioneer (26.11.26)',
