@@ -3,6 +3,41 @@ import { Tournament } from '../data.types';
 
 export const _2026_standard: Tournament[] = [
   {
+    id: 523083,
+    format: Format.STANDARD,
+    name: 'Daily | Standard (08.12.26)',
+    date: '2026-12-08',
+    standings: [
+      { player: 'Elishaa', rank: 1, deck: 'Mono-Red Aggro', points: 9, mp: 3, mw: 3, match_record: '3-0-0', game_record: '6-1-0' },
+      { player: 'NickLatkovich', rank: 2, deck: 'Azorius Control', points: 6, mp: 2, mw: 1, match_record: '2-1-0', game_record: '4-2-0' },
+      { player: 'BRV', rank: 3, deck: 'Izzet Aggro', points: 6, mp: 3, mw: 2, match_record: '2-1-0', game_record: '5-3-0' },
+      { player: 'Ayyyvan', rank: 4, deck: 'Mono-Red Control', points: 6, mp: 3, mw: 2, match_record: '2-1-0', game_record: '4-4-0' },
+      { player: 'vladislavyurel', rank: 5, deck: 'Mono-Green Landfall', points: 3, mp: 2, mw: 0, match_record: '1-2-0', game_record: '3-4-0' },
+      { player: 'IvaD', rank: 6, deck: 'Jund Sacrifice', points: 3, mp: 3, mw: 1, match_record: '1-2-0', game_record: '3-4-0' },
+      { player: 'K1ppy', rank: 7, deck: 'Izzet Mission', points: 3, mp: 2, mw: 0, match_record: '1-2-0', game_record: '3-4-0' },
+    ],
+    rounds: [
+      [
+        { players: ['vladislavyurel', null], winner: 1, record: 'bye' },
+        { players: ['Elishaa', 'NickLatkovich'], winner: 1, record: '2-0-0' },
+        { players: ['IvaD', 'BRV'], winner: 2, record: '2-1-0' },
+        { players: ['Ayyyvan', 'K1ppy'], winner: 1, record: '2-1-0' },
+      ],
+      [
+        { players: ['NickLatkovich', null], winner: 1, record: 'bye' },
+        { players: ['Elishaa', 'BRV'], winner: 1, record: '2-1-0' },
+        { players: ['Ayyyvan', 'vladislavyurel'], winner: 1, record: '2-1-0' },
+        { players: ['IvaD', 'K1ppy'], winner: 1, record: '2-0-0' },
+      ],
+      [
+        { players: ['K1ppy', null], winner: 1, record: 'bye' },
+        { players: ['Elishaa', 'Ayyyvan'], winner: 1, record: '2-0-0' },
+        { players: ['BRV', 'vladislavyurel'], winner: 1, record: '2-0-0' },
+        { players: ['NickLatkovich', 'IvaD'], winner: 1, record: '2-0-0' },
+      ],
+    ],
+  },
+  {
     id: 454037,
     format: Format.STANDARD,
     name: 'Summer League 2026 | Standard #12/12',

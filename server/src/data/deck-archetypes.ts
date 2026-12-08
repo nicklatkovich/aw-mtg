@@ -230,6 +230,7 @@ export const ARCHETYPES = {
   'Sultai Rona Combo': ['UBG', DeckType.COMBO],
   'Sultai Lotus Field': ['UBG', DeckType.COMBO],
   // UR
+  'Izzet Mission': ['UR', DeckType.TEMPO],
   'Izzet Phoenix': ['UR', DeckType.TEMPO],
   'Izzet Monument': ['UR', DeckType.MIDRANGE],
   'Izzet Aggro': ['UR', DeckType.AGGRO],
@@ -348,6 +349,7 @@ export const ARCHETYPES = {
   'Mono-Red Dredge': ['R', DeckType.COMBO],
   'Mono-Red Chandras': 'R',
   'Mono-Red Ponza': 'R',
+  'Mono-Red Control': ['R', DeckType.CONTROL],
   // RG
   'Gruul Aggro': ['RG', DeckType.AGGRO],
   'Gruul Resonance': ['RG', DeckType.AGGRO],
