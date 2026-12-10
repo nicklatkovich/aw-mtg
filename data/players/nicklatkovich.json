@@ -2,8 +2,9 @@
   "guid": "1340ff1d-fb31-41dc-9827-d6bde941be4a",
   "id": "nicklatkovich",
   "display_name": "Latkovich Nikita",
-  "color_stats": {"W":0.6516798418972333,"U":1,"R":0.3947628458498025,"B":0.4688735177865614,"G":0.7159090909090908},
+  "color_stats": {"U":1,"G":0.7200584225900679,"W":0.6421616358325218,"R":0.3889970788704966,"B":0.4620253164556962},
   "recent_events": [
+    {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":9,"rank":[4,9],"deck":{"archetype":"Simic Scapeshift","colors":"UG","type":"Combo"},"match_record":"3-1-0","game_record":"7-2-0"},
     {"id":523083,"name":"Daily | Standard (08.12.26)","date":"2026-12-08","format":"standard","points":6,"rank":[2,7],"deck":{"archetype":"Azorius Control","colors":"WU","type":"Control"},"match_record":"2-1-0","game_record":"4-2-0"},
     {"id":519613,"name":"Daily | Pioneer (03.12.26)","date":"2026-12-03","format":"pioneer","points":6,"rank":[3,5],"deck":{"archetype":"Izzet Creativity","colors":"UR","type":"Combo"},"match_record":"2-2-0","game_record":"4-4-0"},
     {"id":515214,"name":"Daily | Pioneer (26.11.26)","date":"2026-11-26","format":"pioneer","points":6,"rank":[2,8],"deck":{"archetype":"Izzet Creativity","colors":"UR","type":"Combo"},"match_record":"2-1-0","game_record":"5-4-0"},
@@ -147,8 +148,8 @@
     {"id":74627,"date":"2024-03-28","format":"pioneer","points":3,"rank":[8,9],"deck":{"archetype":"Izzet Creativity","colors":"UR","type":"Combo"}},
     {"id":72686,"date":"2024-03-21","format":"pioneer","points":7,"rank":[4,12],"deck":{"archetype":"Azorius Control","colors":"WU","type":"Control"}}
   ],
-  "events_count": 142,
-  "match_played": 561,
-  "match_wins": 294,
-  "favorite_format": ["pioneer", 0.6690140845070423]
+  "events_count": 143,
+  "match_played": 565,
+  "match_wins": 297,
+  "favorite_format": ["pioneer", 0.6713286713286714]
 }

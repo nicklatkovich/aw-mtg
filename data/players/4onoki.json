@@ -2,8 +2,9 @@
   "guid": "a7892ae0-6591-4760-a40d-9444a1f58812",
   "id": "4onoki",
   "display_name": "Plisko Ihar",
-  "color_stats": {"W":0.9015586546349466,"U":0.2165709598031173,"B":0.4667760459392944,"R":1,"G":0.7128794093519276},
+  "color_stats": {"U":0.24118129614438058,"B":0.4913863822805577,"W":0.9015586546349466,"R":1,"G":0.7128794093519276},
   "recent_events": [
+    {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":3,"rank":[9,9],"deck":{"archetype":"Dimir Mission","colors":"UB","type":"Tempo"},"match_record":"1-3-0","game_record":"4-7-0"},
     {"id":479510,"name":"Chaos Pioneer (08.10.26)","date":"2026-10-08","format":"pioneer","points":3,"rank":[6,8],"deck":{"archetype":"Chaos","colors":"WUBRG","type":null},"match_record":"1-2-0","game_record":"3-4-0"},
     {"id":454546,"name":"Summer League 2026 | Pauper #12/12","date":"2026-08-19","format":"pauper","points":9,"rank":[2,16],"match_record":"3-1-0","game_record":"7-4-0"},
     {"id":452590,"name":"Summer League 2026 | Legacy #2/3","date":"2026-08-16","format":"legacy","points":10,"rank":[4,9],"match_record":"3-1-1","game_record":"7-3-3"},
@@ -112,8 +113,8 @@
     {"id":232522,"name":"Daily | Standard (21.01)","date":"2025-01-21","format":"standard","points":7,"rank":[6,16]},
     {"id":130326,"date":"2024-08-08","format":"pioneer","points":6,"rank":[7,12]}
   ],
-  "events_count": 107,
-  "match_played": 406,
-  "match_wins": 185,
-  "favorite_format": ["pauper", 0.5327102803738317]
+  "events_count": 108,
+  "match_played": 410,
+  "match_wins": 186,
+  "favorite_format": ["pauper", 0.5277777777777778]
 }

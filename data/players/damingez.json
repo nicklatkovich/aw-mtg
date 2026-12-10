@@ -2,8 +2,9 @@
   "guid": "5bfb24cd-0bb5-4040-b74f-c535c6a5bf4d",
   "id": "damingez",
   "display_name": "Kryshkavets Egor",
-  "color_stats": {"R":0.4638403990024937,"B":1,"W":0.1396508728179551,"U":0.3765586034912718,"G":0.4139650872817955},
+  "color_stats": {"B":1,"R":0.4315545243619489,"W":0.12993039443155452,"U":0.35034802784222735,"G":0.38515081206496515},
   "recent_events": [
+    {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":6,"rank":[5,9],"deck":{"archetype":"Mono-Black Midrange","colors":"B","type":"Midrange"},"match_record":"2-2-0","game_record":"5-4-0"},
     {"id":497942,"name":"Daily | Pioneer (05.11.26)","date":"2026-11-05","format":"pioneer","points":9,"rank":[3,10],"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"},"match_record":"3-1-0","game_record":"6-3-0"},
     {"id":487121,"name":"Daily | Pioneer (22.10.26)","date":"2026-10-22","format":"pioneer","points":6,"rank":[5,9],"match_record":"2-2-0","game_record":"6-4-0"},
     {"id":459755,"name":"Daily | Pioneer (03.09.26)","date":"2026-09-03","format":"pioneer","points":3,"rank":[6,7],"deck":{"archetype":"Mono-Black Midrange","colors":"B","type":"Midrange"},"match_record":"1-2-0","game_record":"3-4-0"},
@@ -51,8 +52,8 @@
     {"id":244209,"name":"League Standard | Season 11 (3/12)","date":"2025-02-11","format":"standard","points":7,"rank":[5,16]},
     {"id":240839,"name":"League Standard | Season 11 (2/12)","date":"2025-02-04","format":"standard","points":4,"rank":[14,22]}
   ],
-  "events_count": 46,
-  "match_played": 189,
-  "match_wins": 87,
-  "favorite_format": ["pauper", 0.5652173913043478]
+  "events_count": 47,
+  "match_played": 193,
+  "match_wins": 89,
+  "favorite_format": ["pauper", 0.5531914893617021]
 }

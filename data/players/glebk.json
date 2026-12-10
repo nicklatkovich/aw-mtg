@@ -2,8 +2,9 @@
   "guid": "49786616-ed05-4c94-932f-f8d26e8f4360",
   "id": "glebk",
   "display_name": "Krapivnitsky Gleb",
-  "color_stats": {"R":1,"G":0.17553191489361702,"W":0.01595744680851064,"U":0.007092198581560284,"B":0.007092198581560284},
+  "color_stats": {"R":1,"G":0.17247386759581881,"W":0.0156794425087108,"U":0.006968641114982579,"B":0.006968641114982579},
   "recent_events": [
+    {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":9,"rank":[3,9],"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"},"match_record":"3-1-0","game_record":"7-5-0"},
     {"id":519613,"name":"Daily | Pioneer (03.12.26)","date":"2026-12-03","format":"pioneer","points":6,"rank":[4,5],"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"},"match_record":"2-2-0","game_record":"5-5-0"},
     {"id":515214,"name":"Daily | Pioneer (26.11.26)","date":"2026-11-26","format":"pioneer","points":6,"rank":[3,8],"deck":{"archetype":"Gruul Aggro","colors":"RG","type":"Aggro"},"match_record":"2-1-0","game_record":"5-3-0"},
     {"id":505190,"name":"Daily | Pioneer (12.11.26)","date":"2026-11-12","format":"pioneer","points":6,"rank":[4,7],"deck":{"archetype":"Gruul Aggro","colors":"RG","type":"Aggro"},"match_record":"2-1-0","game_record":"5-4-0"},
@@ -100,8 +101,8 @@
     {"id":119664,"date":"2024-07-11","format":"pioneer","points":6,"rank":[6,11]},
     {"id":117232,"date":"2024-07-04","format":"pioneer","points":12,"rank":[1,16]}
   ],
-  "events_count": 95,
-  "match_played": 341,
-  "match_wins": 197,
+  "events_count": 96,
+  "match_played": 345,
+  "match_wins": 200,
   "favorite_format": ["pioneer", 1]
 }
