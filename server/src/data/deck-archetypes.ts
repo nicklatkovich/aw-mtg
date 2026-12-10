@@ -126,6 +126,7 @@ export const ARCHETYPES = {
   'Abzan Rhinos': 'WBG',
   'Abzan Elves': 'WBG',
   // WR
+  'Boros Dwarves': ['WR', DeckType.AGGRO],
   'Boros Heroic': ['WR', DeckType.AGGRO],
   'Boros Goblins': ['WR', DeckType.AGGRO],
   'Boros Aggro': ['WR', DeckType.AGGRO],
@@ -182,6 +183,7 @@ export const ARCHETYPES = {
   'Mono-Blue Elementals': ['U', DeckType.TEMPO],
   'Mono-Blue Mill': 'U',
   // UB
+  'Dimir Mission': ['UB', DeckType.TEMPO],
   'Dimir Control': ['UB', DeckType.CONTROL],
   'Dimir Doomsday': ['UB', DeckType.CONTROL],
   'Dimir Bounce': ['UB', DeckType.MIDRANGE],

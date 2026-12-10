@@ -3,6 +3,53 @@ import { Tournament } from '../data.types';
 
 export const _2026_pioneer: Tournament[] = [
   {
+    id: 523087,
+    format: Format.PIONEER,
+    name: 'Daily | Pioneer (10.12.26)',
+    date: '2026-12-10',
+    standings: [
+      { player: 'diuzhev', rank: 1, deck: 'Azorius Control', points: 9, mp: 3, mw: 2, match_record: '3-1-0', game_record: '7-4-0' },
+      { player: 'BRV', rank: 2, deck: 'Boros Dwarves', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '6-3-0' },
+      { player: 'Tamplier007333', rank: 3, deck: 'Mono-Red Aggro', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-5-0' },
+      { player: 'NickLatkovich', rank: 4, deck: 'Simic Scapeshift', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-2-0' },
+      { player: 'Damingez', rank: 5, deck: 'Mono-Black Midrange', points: 6, mp: 3, mw: 1, match_record: '2-2-0', game_record: '5-4-0' },
+      { player: 'AnklDen', rank: 6, deck: 'Boros Ponza', points: 6, mp: 3, mw: 1, match_record: '2-2-0', game_record: '4-4-0' },
+      { player: 'K1ppy', rank: 7, deck: { archetype: 'Gruul Atarka', name: 'Gruul Atarka Time' }, points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: 'Elishaa', rank: 8, deck: 'Izzet Aggro', points: 3, mp: 3, mw: 0, match_record: '1-3-0', game_record: '3-6-0' },
+      { player: '4onoki', rank: 9, deck: 'Dimir Mission', points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '4-7-0' },
+    ],
+    rounds: [
+      [
+        { players: ['Damingez', null], winner: 1, record: 'bye' },
+        { players: ['BRV', 'diuzhev'], winner: 1, record: '2-1-0' },
+        { players: ['Tamplier007333', 'Elishaa'], winner: 1, record: '2-1-0' },
+        { players: ['AnklDen', 'K1ppy'], winner: 2, record: '2-0-0' },
+        { players: ['4onoki', 'NickLatkovich'], winner: 1, record: '2-1-0' },
+      ],
+      [
+        { players: ['diuzhev', null], winner: 1, record: 'bye' },
+        { players: ['AnklDen', 'BRV'], winner: 1, record: '2-0-0' },
+        { players: ['Damingez', 'K1ppy'], winner: 1, record: '2-0-0' },
+        { players: ['Tamplier007333', '4onoki'], winner: 1, record: '2-1-0' },
+        { players: ['Elishaa', 'NickLatkovich'], winner: 2, record: '2-0-0' },
+      ],
+      [
+        { players: ['Elishaa', null], winner: 1, record: 'bye' },
+        { players: ['Damingez', 'Tamplier007333'], winner: 2, record: '2-1-0' },
+        { players: ['diuzhev', 'K1ppy'], winner: 1, record: '2-1-0' },
+        { players: ['AnklDen', 'NickLatkovich'], winner: 2, record: '2-0-0' },
+        { players: ['BRV', '4onoki'], winner: 1, record: '2-0-0' },
+      ],
+      [
+        { players: ['AnklDen', null], winner: 1, record: 'bye' },
+        { players: ['Tamplier007333', 'diuzhev'], winner: 2, record: '2-1-0' },
+        { players: ['BRV', 'Elishaa'], winner: 1, record: '2-0-0' },
+        { players: ['Damingez', 'NickLatkovich'], winner: 2, record: '2-0-0' },
+        { players: ['K1ppy', '4onoki'], winner: 1, record: '2-1-0' },
+      ],
+    ],
+  },
+  {
     id: 519613,
     format: Format.PIONEER,
     name: 'Daily | Pioneer (03.12.26)',
