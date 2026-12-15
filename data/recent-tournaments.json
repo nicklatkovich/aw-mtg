@@ -1,4 +1,5 @@
 [
+  {"id":"s261215","format":"standard","date":"2026-12-15","name":"Daily | Standard (15.12.26)","players_count":3,"winner":{"player":{"display_name":"Latkovich Nikita","id":"nicklatkovich"},"deck":{"archetype":"Naya Enchantments","colors":"WRG","type":"Midrange"}}},
   {"id":523087,"format":"pioneer","date":"2026-12-10","name":"Daily | Pioneer (10.12.26)","players_count":9,"winner":{"player":{"display_name":"Duzhev Ivan","id":"gerber2000"},"deck":{"archetype":"Azorius Control","colors":"WU","type":"Control"}}},
   {"id":523083,"format":"standard","date":"2026-12-08","name":"Daily | Standard (08.12.26)","players_count":7,"winner":{"player":{"display_name":"Shametko Liza","id":"elishaa"},"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"}}},
   {"id":519613,"format":"pioneer","date":"2026-12-03","name":"Daily | Pioneer (03.12.26)","players_count":5,"winner":{"player":{"display_name":"Chuyanau Dzianis","id":"anklden"},"deck":{"archetype":"Boros Ponza","colors":"WR","type":null}}},

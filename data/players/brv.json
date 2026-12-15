@@ -2,8 +2,9 @@
   "guid": "e32c68c8-9493-4892-b490-952746e51445",
   "id": "brv",
   "display_name": "Brozhat Rostislav",
-  "color_stats": {"W":0.31111634479510125,"R":1,"U":0.7020725388601037,"G":0.3440885539331135,"B":0.016721620348563355},
+  "color_stats": {"R":1,"G":0.34869036482694105,"W":0.308933582787652,"U":0.6971468662301217,"B":0.016604303086997195},
   "recent_events": [
+    {"id":"s261215","name":"Daily | Standard (15.12.26)","date":"2026-12-15","format":"standard","points":0,"rank":[3,3],"deck":{"archetype":"Gruul Delirium","colors":"RG","type":"Aggro"},"match_record":"1-1-0","game_record":"2-2-0"},
     {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":9,"rank":[2,9],"deck":{"archetype":"Boros Dwarves","colors":"WR","type":"Aggro"},"match_record":"3-1-0","game_record":"6-3-0"},
     {"id":523083,"name":"Daily | Standard (08.12.26)","date":"2026-12-08","format":"standard","points":6,"rank":[3,7],"deck":{"archetype":"Izzet Aggro","colors":"UR","type":"Aggro"},"match_record":"2-1-0","game_record":"5-3-0"},
     {"id":519613,"name":"Daily | Pioneer (03.12.26)","date":"2026-12-03","format":"pioneer","points":9,"rank":[2,5],"deck":{"archetype":"Gruul Delirium","colors":"RG","type":"Aggro"},"match_record":"3-1-0","game_record":"7-4-0"},
@@ -227,8 +228,8 @@
     {"id":82321,"date":"2024-04-11","format":"pioneer","points":9,"rank":[2,12]},
     {"id":74084,"date":"2024-04-04","format":"pioneer","points":0,"rank":[8,8]}
   ],
-  "events_count": 222,
-  "match_played": 869,
-  "match_wins": 486,
-  "favorite_format": ["pioneer", 0.5135135135135135]
+  "events_count": 223,
+  "match_played": 871,
+  "match_wins": 487,
+  "favorite_format": ["pioneer", 0.5112107623318386]
 }
