@@ -18,6 +18,7 @@ const TournamentPage: React.FC = () => {
           const displayMatchRecord = data.standings.some((s) => s.match_record);
           const displayGameRecord = data.standings.some((s) => s.game_record);
           const displayDecks = data.standings.slice(1).some((s) => s.deck);
+          const displayPoints = data.standings.some((s) => s.points > 0);
           const winnerDeck = data.standings[0]?.deck;
           const formatColumn = data.format === Format.TRIOS && data.standings.some((s) => s.format);
           return (
@@ -50,7 +51,7 @@ const TournamentPage: React.FC = () => {
                   gridTemplateColumns: [
                     'max-content',
                     'max-content',
-                    'max-content',
+                    ...(displayPoints ? ['max-content'] : []),
                     ...(formatColumn ? ['max-content'] : []),
                     ...(displayDecks ? ['max-content'] : []),
                     ...(displayMatchRecord ? ['max-content'] : []),
@@ -63,7 +64,7 @@ const TournamentPage: React.FC = () => {
                 <div style={{ display: 'contents' }}>
                   <div className="cell">Rank</div>
                   <div className="cell">Player</div>
-                  <div className="cell">Points</div>
+                  {displayPoints ? <div className="cell">Points</div> : null}
                   {formatColumn ? <div className="cell">Format</div> : null}
                   {displayDecks ? <div className="cell">Deck</div> : null}
                   {displayMatchRecord ? <div className="cell">Match Record</div> : null}
@@ -84,7 +85,7 @@ const TournamentPage: React.FC = () => {
                         s.player.display_name
                       )}
                     </div>
-                    <div className="cell">{s.points}</div>
+                    {displayPoints ? <div className="cell">{s.points}</div> : null}
                     {formatColumn ? (
                       <div className="cell">{s.format ? <FormatComponent value={s.format} /> : '?'}</div>
                     ) : null}

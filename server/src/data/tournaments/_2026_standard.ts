@@ -3,6 +3,24 @@ import { Tournament } from '../data.types';
 
 export const _2026_standard: Tournament[] = [
   {
+    id: 's261215',
+    format: Format.STANDARD,
+    name: 'Daily | Standard (15.12.26)',
+    date: '2026-12-15',
+    standings: [
+      { player: 'NickLatkovich', rank: 1, deck: 'Naya Enchantments', points: 0, mp: 3, mw: 2, match_record: '2-1-0', game_record: '4-3-0' },
+      { player: 'K1ppy', rank: 2, deck: 'Mono-Red Aggro', points: 0, mp: 3, mw: 1, match_record: '1-2-0', game_record: '3-3-0' },
+      { player: 'BRV', rank: 3, deck: 'Gruul Delirium', points: 0, mp: 2, mw: 1, match_record: '1-1-0', game_record: '2-2-0' },
+    ],
+    rounds: [
+      //
+      [{ players: ['NickLatkovich', 'BRV'], winner: 1, record: '2-0-0' }],
+      [{ players: ['NickLatkovich', 'K1ppy'], winner: 2, record: '2-0-0' }],
+      [{ players: ['BRV', 'K1ppy'], winner: 1, record: '2-0-0' }],
+      [{ players: ['NickLatkovich', 'K1ppy'], winner: 1, record: '2-1-0' }],
+    ],
+  },
+  {
     id: 523083,
     format: Format.STANDARD,
     name: 'Daily | Standard (08.12.26)',

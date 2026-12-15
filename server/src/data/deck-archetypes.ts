@@ -149,6 +149,7 @@ export const ARCHETYPES = {
   'Boros Ponza': 'WR',
   'Boros Cauldron': 'WR',
   // WRG
+  'Naya Enchantments': ['WRG', DeckType.MIDRANGE],
   'Naya Adventures': 'WRG',
   'Naya Maverick': 'WRG',
   'Naya Gates': 'WRG',
