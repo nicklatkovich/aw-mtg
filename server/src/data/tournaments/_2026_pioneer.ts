@@ -3,6 +3,54 @@ import { Tournament } from '../data.types';
 
 export const _2026_pioneer: Tournament[] = [
   {
+    id: 530666,
+    format: Format.PIONEER,
+    name: 'Chaos Pioneer (17.12.26)',
+    date: '2026-12-17',
+    standings: [
+      { player: 'NickLatkovich', rank: 1, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '6-5-0' },
+      { player: 'AnklDen', rank: 2, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-2-0' },
+      { player: 'diuzhev', rank: 3, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-4-0' },
+      { player: '_Shatun_', rank: 4, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: 'BRV', rank: 5, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '4-6-0' },
+      { player: 'K1ppy', rank: 6, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '4-5-0' },
+      { player: 'Melamasta', rank: 7, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: 'Tamplier007333', rank: 8, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: '4onoki', rank: 9, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '5-7-0' },
+      { player: 'Akel', rank: 10, deck: { name: 'Chaos', colors: 'WUBRG' }, points: 0, mp: 4, mw: 0, match_record: '0-4-0', game_record: '3-7-0' },
+    ],
+    rounds: [
+      [
+        { players: ['Melamasta', '_Shatun_'], winner: 2, record: '2-0-0' },
+        { players: ['Akel', 'Tamplier007333'], winner: 2, record: '2-1-0' },
+        { players: ['4onoki', 'BRV'], winner: 2, record: '2-1-0' },
+        { players: ['diuzhev', 'NickLatkovich'], winner: 1, record: '2-0-0' },
+        { players: ['AnklDen', 'K1ppy'], winner: 1, record: '2-0-0' },
+      ],
+      [
+        { players: ['Tamplier007333', 'NickLatkovich'], winner: 2, record: '2-1-0' },
+        { players: ['BRV', 'diuzhev'], winner: 1, record: '2-1-0' },
+        { players: ['AnklDen', '_Shatun_'], winner: 1, record: '2-0-0' },
+        { players: ['4onoki', 'Melamasta'], winner: 2, record: '2-1-0' },
+        { players: ['Akel', 'K1ppy'], winner: 2, record: '2-1-0' },
+      ],
+      [
+        { players: ['AnklDen', 'BRV'], winner: 1, record: '2-0-0' },
+        { players: ['Tamplier007333', 'Melamasta'], winner: 2, record: '2-0-0' },
+        { players: ['_Shatun_', 'diuzhev'], winner: 2, record: '2-1-0' },
+        { players: ['K1ppy', 'NickLatkovich'], winner: 2, record: '2-1-0' },
+        { players: ['Akel', '4onoki'], winner: 2, record: '2-1-0' },
+      ],
+      [
+        { players: ['AnklDen', 'NickLatkovich'], winner: 2, record: '2-1-0' },
+        { players: ['BRV', 'Tamplier007333'], winner: 2, record: '2-0-0' },
+        { players: ['diuzhev', 'Melamasta'], winner: 1, record: '2-1-0' },
+        { players: ['_Shatun_', '4onoki'], winner: 1, record: '2-1-0' },
+        { players: ['K1ppy', 'Akel'], winner: 1, record: '1-0-0' },
+      ],
+    ],
+  },
+  {
     id: 523087,
     format: Format.PIONEER,
     name: 'Daily | Pioneer (10.12.26)',
