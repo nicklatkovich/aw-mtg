@@ -8,6 +8,7 @@ export type MatchPlayerResultDTO =
       res: 1 | -1 | 0; // 1=win; -1=lose; 0=draw
       teamWin?: boolean;
       notFinished?: boolean;
+      deck?: DeckDTO;
     });
 
 export type TournamentResultDTO = {
@@ -25,4 +26,5 @@ export type TournamentResultDTO = {
     rounds?: Array<null | MatchPlayerResultDTO>;
     format?: Format; // only for trios
   }>;
+  hide_decks?: boolean;
 };

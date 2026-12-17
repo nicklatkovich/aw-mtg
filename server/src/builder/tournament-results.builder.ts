@@ -13,6 +13,7 @@ export function buildTournamentResults(playersMap: Map<string, PlayerDTO>): Reco
       date: tournament.date,
       name: tournament.name,
       format: tournament.format,
+      hide_decks: tournament.hide_decks,
       standings: tournament.standings.map((standings) => {
         let display_name: string;
         let player_id: string | undefined;
@@ -35,7 +36,7 @@ export function buildTournamentResults(playersMap: Map<string, PlayerDTO>): Reco
           match_record: standings.match_record,
           game_record: standings.game_record,
           format: standings.format,
-          rounds: tournament.rounds?.map<MatchPlayerResultDTO | null>((round) => {
+          rounds: tournament.rounds?.map<MatchPlayerResultDTO | null>((round, roundIndex) => {
             const matchesWithSelfInd = round.map((m) => ({
               match: m,
               selfInd: m.players.findIndex(
@@ -64,7 +65,13 @@ export function buildTournamentResults(playersMap: Map<string, PlayerDTO>): Reco
             let record;
             if (match.record) record = win ? match.record : flipRecord(match.record);
             else record = res === 1 ? 'win' : res === 0 ? (match.notFinished ? '-' : 'draw') : 'lose';
-            return { vs, record, res, teamWin: teamWin, notFinished: match.notFinished };
+            const matchDeckValue = standings.decks_by_round?.[roundIndex];
+            const matchDeckDesc =
+              typeof matchDeckValue === 'number'
+                ? tournament.decks?.find((d) => d.key === matchDeckValue)
+                : matchDeckValue;
+            const matchDeck = toDeckDTO(matchDeckDesc) ?? undefined;
+            return { vs, record, res, teamWin: teamWin, notFinished: match.notFinished, deck: matchDeck };
           }),
         };
       }),

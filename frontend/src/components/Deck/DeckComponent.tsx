@@ -11,7 +11,8 @@ import c from './images/c.png';
 const DeckComponent: React.FC<{
   deck?: DeckDTO | null;
   blackBorder?: boolean;
-}> = ({ deck, blackBorder }) => {
+  multiline?: boolean;
+}> = ({ deck, blackBorder, multiline }) => {
   if (!deck) return null;
   return (
     <span>
@@ -39,6 +40,7 @@ const DeckComponent: React.FC<{
         src={c}
         className={`${styles.img} ${deck.colors?.includes('c') ? styles.img__active : ''} ${blackBorder ? styles.img__black_border : ''}`}
       />
+      {multiline ? <br /> : null}
       <span>{deck.archetype}</span>
     </span>
   );

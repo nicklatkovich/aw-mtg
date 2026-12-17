@@ -17,7 +17,7 @@ const TournamentPage: React.FC = () => {
           const rounds = Math.max(...data.standings.map((s) => s.rounds?.length ?? 0));
           const displayMatchRecord = data.standings.some((s) => s.match_record);
           const displayGameRecord = data.standings.some((s) => s.game_record);
-          const displayDecks = data.standings.slice(1).some((s) => s.deck);
+          const displayDecks = !data.hide_decks && data.standings.slice(1).some((s) => s.deck);
           const displayPoints = data.standings.some((s) => s.points > 0);
           const winnerDeck = data.standings[0]?.deck;
           const formatColumn = data.format === Format.TRIOS && data.standings.some((s) => s.format);
@@ -40,7 +40,7 @@ const TournamentPage: React.FC = () => {
                   </a>
                 </div>
               ) : null}
-              {!displayDecks && winnerDeck ? (
+              {!data.hide_decks && !displayDecks && winnerDeck ? (
                 <div style={{ marginTop: '16px' }}>
                   Winner deck: <DeckComponent deck={winnerDeck} />
                 </div>
@@ -76,7 +76,11 @@ const TournamentPage: React.FC = () => {
                   ))}
                 </div>
                 {data.standings.slice(0).map((s) => (
-                  <div key={s.rank} style={{ display: 'contents' }}>
+                  <div
+                    key={s.rank}
+                    style={{ display: 'contents' }}
+                    className={s.rounds?.some((r) => r && typeof r === 'object' && r.deck) ? 'increased-height' : ''}
+                  >
                     <div className="cell">{s.rank}</div>
                     <div className="cell left">
                       {s.player.id ? (
@@ -97,7 +101,7 @@ const TournamentPage: React.FC = () => {
                     {displayMatchRecord ? <div className="cell">{s.match_record}</div> : null}
                     {displayGameRecord ? <div className="cell">{s.game_record}</div> : null}
                     {Array.from({ length: rounds }).map((_, i) => {
-                      let className = `cell`;
+                      let className = `cell column`;
                       const r = s.rounds?.[i];
                       if (!r) return <div className={className}>-</div>;
                       if (r === 'bye') return <div className={`${className} round--bye`}>bye</div>;
@@ -111,7 +115,10 @@ const TournamentPage: React.FC = () => {
                         r.record ?? (r.res === -1 ? 'lose' : r.res === 0 ? (r.notFinished ? '-' : 'draw') : 'win');
                       return (
                         <div key={i.toString(10)} className={className}>
-                          {r.pod === undefined ? r.vs : String.fromCharCode(64 + r.pod)}: {record}
+                          <span>
+                            {r.pod === undefined ? r.vs : String.fromCharCode(64 + r.pod)}: {record}
+                          </span>
+                          {r.deck ? <DeckComponent deck={r.deck} multiline={true} /> : null}
                         </div>
                       );
                     })}

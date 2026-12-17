@@ -3,7 +3,8 @@ import { ARCHETYPES } from './deck-archetypes';
 
 export type DeckArchetype = keyof typeof ARCHETYPES;
 
-export type Deck = DeckArchetype | { archetype?: DeckArchetype; colors?: string; type?: DeckType; name?: string };
+export type DeckDesc = { archetype?: DeckArchetype; colors?: string; type?: DeckType; name?: string };
+export type Deck = DeckArchetype | DeckDesc;
 
 // null;win:2 - bye without 3 points (to prevent mocked bye to be counted as a drop,
 // eg in case of 5 players each-vs-each)
@@ -24,6 +25,7 @@ export type Standing = {
   mp?: number;
   mw?: number;
   deck?: Deck;
+  decks_by_round?: Array<null | Deck | number>;
   match_record?: string;
   game_record?: string;
   ignoreResults?: boolean; // true if this result should be ignored for ladder
@@ -45,4 +47,6 @@ export type Tournament = {
   leagueProps?: {
     disable_4_0_extra_point?: boolean;
   };
+  decks?: Array<DeckDesc & { key: number; rank: number; mp?: number; mw?: number }>;
+  hide_decks?: boolean;
 };

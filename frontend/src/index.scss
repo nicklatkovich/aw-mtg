@@ -20,6 +20,7 @@
 a {
   color: inherit;
   text-decoration: none;
+
   &:hover {
     color: $color-info;
     text-decoration: underline;
@@ -32,7 +33,8 @@ body {
   display: flex;
   min-width: $min-width;
   min-height: calc(100vh - $header-size - 32px);
-  padding-top: $header-size; /* Reserve space for fixed header */
+  padding-top: $header-size;
+  /* Reserve space for fixed header */
   padding-bottom: 32px;
 }
 
@@ -49,7 +51,7 @@ h2 {
 .grid-table {
   display: grid;
 
-  & > * {
+  &>* {
     & .cell {
       display: flex;
       align-items: center;
@@ -57,23 +59,30 @@ h2 {
       padding: 4px 8px;
       overflow: hidden;
       text-overflow: ellipsis;
+
       &.red-highlight {
         font-size: 20px;
         color: #ff4444;
         font-weight: bold;
       }
+
       &.red {
         color: #ff4444;
+      }
+
+      &.column {
+        flex-direction: column;
       }
     }
   }
 
-  &:not(.standard) > * {
+  &:not(.standard)>* {
     &:first-child .cell {
       font-weight: bold;
       border: solid $color-active-border;
       border-width: 0 0 2px 0;
     }
+
     & .cell {
       height: 27px;
       white-space: nowrap;
@@ -86,61 +95,79 @@ h2 {
         justify-content: left;
       }
     }
+
     &:nth-last-child(2n):not(:first-child) {
       & .cell {
         background-color: $color-bg-1;
+
         &.round--team-win,
         &.green-cell {
           background-color: $color-bg-green-1;
         }
+
         &.round--team-lose {
           background-color: $color-bg-red-1;
         }
       }
+
       &.red-row .cell {
         background-color: $color-bg-red-1;
       }
+
       &.green-row .cell {
         background-color: $color-bg-green-1;
       }
     }
+
     &:nth-last-child(2n + 1):not(:first-child) {
       & .cell {
         background-color: $color-bg-2;
+
         &.round--team-win,
         &.green-cell {
           background-color: $color-bg-green-2;
         }
+
         &.round--team-lose {
           background-color: $color-bg-red-2;
         }
       }
+
       &.red-row .cell {
         background-color: $color-bg-red-2;
       }
+
       &.green-row .cell {
         background-color: $color-bg-green-2;
       }
     }
-    & > a:hover {
+
+    &>a:hover {
       &:has(a:hover) .cell {
         color: $color-fg-1;
       }
+
       &:not(:has(a:hover)) .cell {
         background-color: $color-bg-3;
       }
     }
   }
 
+  &>*.increased-height>.cell {
+    height: 81px;
+  }
+
   &.trios-format {
-    & > * {
-      &:nth-child(3n+4) > .cell {
+    &>* {
+      &:nth-child(3n+4)>.cell {
         border-bottom: solid $color-active-border 2px;
       }
-      & > .cell {
+
+      &>.cell {
         &.round--team-win {
           background-color: $color-bg-green-1;
         }
+
         &.round--team-lose {
           background-color: $color-bg-red-1;
         }
@@ -154,20 +181,25 @@ table {
 
   border-collapse: collapse;
   border: none;
+
   & tr {
     height: 36px;
+
     &.link:hover {
       background-color: #ffffff10;
+
       & th {
         color: $color-info;
       }
     }
   }
+
   & th {
     font-weight: 400;
     border: none;
     padding: 4px 8px;
   }
+
   & thead {
     border: solid $color-active-border;
     border-width: 0 0 2px 0;
@@ -175,6 +207,7 @@ table {
 
   & tbody {
     & tr {
+
       // border: solid $color-bg-2;
       // border-width: 1px 0;
       &:nth-last-child(2n + 1) {
@@ -236,18 +269,22 @@ table {
   color: $color-var-1;
 }
 
+// .round--win>span:first-child {
 .round--win {
   color: $color-win;
 }
 
+// .round--draw>span:first-child {
 .round--draw {
   color: $color-draw;
 }
 
+// .round--lose>span:first-child {
 .round--lose {
   color: $color-lose;
 }
 
+// .round--bye>span:first-child {
 .round--bye {
   color: $color-bye;
 }
@@ -266,40 +303,51 @@ table {
   color: black;
   background-color: white;
   text-align: center;
+
   & div {
     &:first-child div {
       font-weight: bold;
     }
+
     &:not(:first-child) {
+
       & div:nth-child(3),
       & div:last-child {
         text-align: left;
       }
     }
+
     & div {
       padding: 1px 4px;
       background-color: white;
       outline: 1px solid #00000020;
+
       // border: solid #00000020 1px;
       & img.active {
         border-color: black;
       }
+
       &.left {
         justify-content: left;
       }
     }
+
     &:nth-child(1) div {
       background-color: #f4b26b;
     }
+
     &:nth-child(2) div {
       background-color: #e4b8af;
     }
+
     &:nth-child(3) div {
       background-color: #f2cbca;
     }
+
     &:nth-child(4) div {
       background-color: #f2ddde;
     }
+
     & div:first-child {
       background-color: #e9f7ecff;
     }
@@ -307,7 +355,7 @@ table {
 }
 
 .archive-page {
-  & > ul > li {
+  &>ul>li {
     text-align: left;
   }
 }
