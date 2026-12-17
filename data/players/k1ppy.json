@@ -2,8 +2,9 @@
   "guid": "80d52a7c-b225-4438-9779-52897511fd5a",
   "id": "k1ppy",
   "display_name": "Kondibor Nikita",
-  "color_stats": {"R":1,"G":0.5144356955380578,"U":0.120734908136483,"W":0.22572178477690297,"B":0.10761154855643047},
+  "color_stats": {"W":0.22976501305483032,"U":0.12532637075718017,"B":0.11227154046997392,"R":1,"G":0.5169712793733681},
   "recent_events": [
+    {"id":530666,"name":"Chaos Pioneer (17.12.26)","date":"2026-12-17","format":"pioneer","points":6,"rank":[6,10],"deck":{"archetype":"Chaos","colors":"WUBRG","type":null},"match_record":"2-2-0","game_record":"4-5-0"},
     {"id":"s261215","name":"Daily | Standard (15.12.26)","date":"2026-12-15","format":"standard","points":0,"rank":[2,3],"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"},"match_record":"1-2-0","game_record":"3-3-0"},
     {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":6,"rank":[7,9],"deck":{"archetype":"Gruul Atarka Time","colors":"RG","type":null},"match_record":"2-2-0","game_record":"5-5-0"},
     {"id":523083,"name":"Daily | Standard (08.12.26)","date":"2026-12-08","format":"standard","points":3,"rank":[7,7],"deck":{"archetype":"Izzet Mission","colors":"UR","type":"Tempo"},"match_record":"1-2-0","game_record":"3-4-0"},
@@ -116,8 +117,8 @@
     {"id":106911,"date":"2024-06-13","format":"pioneer","points":3,"rank":[10,12]},
     {"id":91514,"date":"2024-05-09","format":"pioneer","points":3,"rank":[12,12]}
   ],
-  "events_count": 111,
-  "match_played": 434,
-  "match_wins": 246,
-  "favorite_format": ["pioneer", 0.5855855855855856]
+  "events_count": 112,
+  "match_played": 438,
+  "match_wins": 248,
+  "favorite_format": ["pioneer", 0.5892857142857143]
 }
