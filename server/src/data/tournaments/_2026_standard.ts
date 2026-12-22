@@ -3,6 +3,32 @@ import { Tournament } from '../data.types';
 
 export const _2026_standard: Tournament[] = [
   {
+    id: 533499,
+    format: Format.STANDARD,
+    name: 'Daily | Standard (22.12.26)',
+    date: '2026-12-22',
+    standings: [
+      { player: 'BRV', rank: 1, deck: 'Izzet Aggro', points: 9, mp: 3, mw: 3, match_record: '3-0-0', game_record: '6-1-0' },
+      { player: 'NickLatkovich', rank: 2, deck: { archetype: 'Quintorius Combo', colors: 'WURG' }, points: 6, mp: 3, mw: 2, match_record: '2-1-0', game_record: '5-2-0' },
+      { player: 'Ayyyvan', rank: 3, deck: 'Mono-Red Control', points: 3, mp: 3, mw: 1, match_record: '1-2-0', game_record: '2-5-0' },
+      { player: 'DanF27', rank: 4, deck: '5c Humans', points: 0, mp: 3, mw: 0, match_record: '0-3-0', game_record: '1-6-0' },
+    ],
+    rounds: [
+      [
+        { players: ['NickLatkovich', 'BRV'], winner: 2, record: '2-1-0' },
+        { players: ['DanF27', 'Ayyyvan'], winner: 2, record: '2-1-0' },
+      ],
+      [
+        { players: ['Ayyyvan', 'BRV'], winner: 2, record: '2-0-0' },
+        { players: ['DanF27', 'NickLatkovich'], winner: 2, record: '2-0-0' },
+      ],
+      [
+        { players: ['BRV', 'DanF27'], winner: 1, record: '2-0-0' },
+        { players: ['NickLatkovich', 'Ayyyvan'], winner: 1, record: '2-0-0' },
+      ],
+    ],
+  },
+  {
     id: 's261215',
     format: Format.STANDARD,
     name: 'Daily | Standard (15.12.26)',

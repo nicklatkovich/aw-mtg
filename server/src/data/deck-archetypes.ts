@@ -397,6 +397,7 @@ export const ARCHETYPES = {
   '4c Altar Combo': 'UBRG',
   '4c Altar Tron': 'UBRG',
   // 5c
+  '5c Humans': ['WUBRG', DeckType.AGGRO],
   "Lich's Mastery": ['WUBRG', DeckType.COMBO],
   'Niv to Light': ['WUBRG', DeckType.CONTROL],
   'Quintorius Combo': ['WUBRG', DeckType.COMBO],
