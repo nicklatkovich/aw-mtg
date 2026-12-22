@@ -1,7 +1,7 @@
 {
   "guid": "3912f954-8c2c-4601-8c9e-563840ab3d32",
   "id": "ayyyvan",
-  "display_name": "Ivan Dubovik",
+  "display_name": "Dubovik Ivan",
   "color_stats": {"R":1},
   "recent_events": [
     {"id":533499,"name":"Daily | Standard (22.12.26)","date":"2026-12-22","format":"standard","points":3,"rank":[3,4],"deck":{"archetype":"Mono-Red Control","colors":"R","type":"Control"},"match_record":"1-2-0","game_record":"2-5-0"},

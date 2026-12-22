@@ -52,7 +52,7 @@
   {"id":"egorov","display_name":"Egorov Ivan","events_count":3,"match_played":5,"match_wins":0,"color_stats":{"B":1,"R":1},"favorite_format":["pioneer",1]},
   {"id":"bokoni","display_name":"Bondarenko Konstantin","events_count":2,"match_played":8,"match_wins":3,"color_stats":{"B":1,"G":0.3333333333333333},"favorite_format":["pioneer",1]},
   {"id":"tkachenko","display_name":"Tkachenko Mikhail","events_count":3,"match_played":9,"match_wins":8,"color_stats":{"W":1,"U":1,"B":1},"favorite_format":["commander",1]},
-  {"id":"ayyyvan","display_name":"Ivan Dubovik","events_count":7,"match_played":26,"match_wins":7,"color_stats":{"R":1},"favorite_format":["draft",0.42857142857142855]},
+  {"id":"ayyyvan","display_name":"Dubovik Ivan","events_count":7,"match_played":26,"match_wins":7,"color_stats":{"R":1},"favorite_format":["draft",0.42857142857142855]},
   {"id":"choxotel","display_name":"Berezin Ivan","events_count":2,"match_played":11,"match_wins":5,"color_stats":{"U":0.5,"R":0.5,"G":1},"favorite_format":["pioneer",0.5]},
   {"id":"spellstutter","display_name":"Belousov Timophey","events_count":20,"match_played":77,"match_wins":35,"color_stats":{"U":1,"B":0.25,"R":0.43749999999999994,"G":0.1875,"W":0.375},"favorite_format":["pauper",0.65]},
   {"id":"mihn","display_name":"Nikolaenko Mikhail","events_count":9,"match_played":35,"match_wins":9,"color_stats":{"U":1,"R":0.625,"B":0.125},"favorite_format":["standard",0.5555555555555556]},
