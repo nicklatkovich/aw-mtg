@@ -4,6 +4,7 @@
   "display_name": "Ivan Dubovik",
   "color_stats": {"R":1},
   "recent_events": [
+    {"id":533499,"name":"Daily | Standard (22.12.26)","date":"2026-12-22","format":"standard","points":3,"rank":[3,4],"deck":{"archetype":"Mono-Red Control","colors":"R","type":"Control"},"match_record":"1-2-0","game_record":"2-5-0"},
     {"id":523083,"name":"Daily | Standard (08.12.26)","date":"2026-12-08","format":"standard","points":6,"rank":[4,7],"deck":{"archetype":"Mono-Red Control","colors":"R","type":"Control"},"match_record":"2-1-0","game_record":"4-4-0"},
     {"id":449000,"name":"Summer League 2026 | Draft #9 (MSH)","date":"2026-07-31","format":"draft","points":3,"rank":[10,10],"match_record":"1-3-0","game_record":"2-6-0"},
     {"id":441690,"name":"BRO TOUR Double Draft (SOS+ECL+TLA)","date":"2026-07-04","format":"draft","points":3,"rank":[18,19],"match_record":"1-5-0","game_record":"4-11-0"},
@@ -11,8 +12,8 @@
     {"id":439604,"name":"Summer League 2026 | Sealed #1 (MSH)","date":"2026-06-26","format":"sealed","points":3,"rank":[6,8],"match_record":"1-2-0","game_record":"4-5-0"},
     {"id":437878,"name":"Summer League 2026 | Draft #2 (ECL)","date":"2026-06-19","format":"draft","points":2,"rank":[9,10],"match_record":"0-2-2","game_record":"1-4-3"}
   ],
-  "events_count": 6,
-  "match_played": 23,
-  "match_wins": 6,
-  "favorite_format": ["draft", 0.5]
+  "events_count": 7,
+  "match_played": 26,
+  "match_wins": 7,
+  "favorite_format": ["draft", 0.42857142857142855]
 }

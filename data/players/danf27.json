@@ -1,0 +1,13 @@
+{
+  "guid": "354016b2-6b8f-4a0a-bf7d-8916ab8d07d6",
+  "id": "danf27",
+  "display_name": "Fedosenko Danila",
+  "color_stats": {"W":1,"U":1,"B":1,"R":1,"G":1},
+  "recent_events": [
+    {"id":533499,"name":"Daily | Standard (22.12.26)","date":"2026-12-22","format":"standard","points":0,"rank":[4,4],"deck":{"archetype":"5c Humans","colors":"WUBRG","type":"Aggro"},"match_record":"0-3-0","game_record":"1-6-0"}
+  ],
+  "events_count": 1,
+  "match_played": 3,
+  "match_wins": 0,
+  "favorite_format": ["standard", 1]
+}
