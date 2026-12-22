@@ -11,7 +11,7 @@ export const _2026_standard: Tournament[] = [
       { player: 'BRV', rank: 1, deck: 'Izzet Aggro', points: 9, mp: 3, mw: 3, match_record: '3-0-0', game_record: '6-1-0' },
       { player: 'NickLatkovich', rank: 2, deck: { archetype: 'Quintorius Combo', colors: 'WURG' }, points: 6, mp: 3, mw: 2, match_record: '2-1-0', game_record: '5-2-0' },
       { player: 'Ayyyvan', rank: 3, deck: 'Mono-Red Control', points: 3, mp: 3, mw: 1, match_record: '1-2-0', game_record: '2-5-0' },
-      { player: 'DanF27', rank: 4, deck: '5c Humans', points: 0, mp: 3, mw: 0, match_record: '0-3-0', game_record: '1-6-0' },
+      { player: 'DanF27', rank: 4, deck: '5c Allies', points: 0, mp: 3, mw: 0, match_record: '0-3-0', game_record: '1-6-0' },
     ],
     rounds: [
       [

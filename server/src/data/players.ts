@@ -211,7 +211,7 @@ export const playersByGuid: { [id in string]?: string | [name: string, { id: str
   '963894d3-147e-4e27-8f58-ae81349c448c': 'Yurel Vladislav',
   '620daa87-8c20-4152-bf50-78d63017a1ee': 'Derkach Sergey',
   '4f7a377e-64ad-4971-a08e-b5a5e4eac007': 'Rasuk Daniil',
-  '3912f954-8c2c-4601-8c9e-563840ab3d32': 'Ivan Dubovik',
+  '3912f954-8c2c-4601-8c9e-563840ab3d32': 'Dubovik Ivan',
   '32e3b0dd-0de2-46af-8cf5-6187548f4e42': 'Wang Dennis',
   'a984b90b-e758-41eb-9ebd-46e1b520c10e': 'Beliy Artemiy',
   'a931c076-d03d-4ab3-ac20-a8fca3934016': 'Ferrari Antonio',
