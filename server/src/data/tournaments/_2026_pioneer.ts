@@ -3,6 +3,54 @@ import { Tournament } from '../data.types';
 
 export const _2026_pioneer: Tournament[] = [
   {
+    id: 534587,
+    format: Format.PIONEER,
+    name: "New Year's Event | Pioneer (24.12.26)",
+    date: '2026-12-24',
+    standings: [
+      { player: 'AnklDen', rank: 1, deck: 'Golgari Midrange', points: 12, mp: 4, mw: 4, match_record: '4-0-0', game_record: '8-3-0' },
+      { player: 'Barbossa', rank: 2, deck: 'Mono-White Humans', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '6-3-0' },
+      { player: 'Akel', rank: 3, deck: 'Jund Sacrifice', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-4-0' },
+      { player: 'K1ppy', rank: 4, deck: 'Selesnya Company', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-6-0' },
+      { player: 'NickLatkovich', rank: 5, deck: 'Simic Scapeshift', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '6-5-0' },
+      { player: 'pidlik', rank: 6, deck: 'Gruul Bard Class', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '6-5-0' },
+      { player: 'TroV1', rank: 7, deck: 'Azorius Control', points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '5-7-0' },
+      { player: 'Elishaa', rank: 8, deck: 'Izzet Aggro', points: 3, mp: 3, mw: 0, match_record: '1-3-0', game_record: '4-6-0' },
+      { player: 'BRV', rank: 9, deck: 'Izzet Spellementals', points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '3-7-0' },
+      { player: 'Tamplier007333', rank: 10, deck: 'Gruul Aggro', points: 3, mp: 3, mw: 1, match_record: '1-2-0', game_record: '3-5-0' },
+    ],
+    rounds: [
+      [
+        { players: ['TroV1', 'Tamplier007333'], winner: 1, record: '2-1-0' },
+        { players: ['Akel', 'AnklDen'], winner: 2, record: '2-1-0' },
+        { players: ['Elishaa', 'NickLatkovich'], winner: 2, record: '2-1-0' },
+        { players: ['BRV', 'K1ppy'], winner: 2, record: '2-1-0' },
+        { players: ['Barbossa', 'pidlik'], winner: 1, record: '2-1-0' },
+      ],
+      [
+        { players: ['Tamplier007333', 'NickLatkovich'], winner: 1, record: '2-1-0' },
+        { players: ['AnklDen', 'TroV1'], winner: 1, record: '2-1-0' },
+        { players: ['Barbossa', 'K1ppy'], winner: 1, record: '2-0-0' },
+        { players: ['pidlik', 'BRV'], winner: 2, record: '2-1-0' },
+        { players: ['Akel', 'Elishaa'], winner: 1, record: '2-1-0' },
+      ],
+      [
+        { players: ['AnklDen', 'Barbossa'], winner: 1, record: '2-0-0' },
+        { players: ['Tamplier007333', 'Akel'], winner: 2, record: '2-0-0' },
+        { players: ['NickLatkovich', 'BRV'], winner: 1, record: '2-0-0' },
+        { players: ['K1ppy', 'TroV1'], winner: 1, record: '2-1-0' },
+        { players: ['pidlik', 'Elishaa'], winner: 1, record: '2-0-0' },
+      ],
+      [
+        { players: ['Elishaa', null], winner: 1, record: 'bye' },
+        { players: ['AnklDen', 'NickLatkovich'], winner: 1, record: '2-1-0' },
+        { players: ['Barbossa', 'BRV'], winner: 1, record: '2-0-0' },
+        { players: ['Akel', 'K1ppy'], winner: 1, record: '2-1-0' },
+        { players: ['pidlik', 'TroV1'], winner: 1, record: '2-1-0' },
+      ],
+    ],
+  },
+  {
     id: 530666,
     format: Format.PIONEER,
     name: 'Chaos Pioneer (17.12.26)',
