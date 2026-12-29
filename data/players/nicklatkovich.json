@@ -2,8 +2,9 @@
   "guid": "1340ff1d-fb31-41dc-9827-d6bde941be4a",
   "id": "nicklatkovich",
   "display_name": "Latkovich Nikita",
-  "color_stats": {"U":1,"G":0.7370914258645187,"W":0.647086688773093,"R":0.4007579346281383,"B":0.4552344860255803},
+  "color_stats": {"W":0.6503988737681836,"U":1,"G":0.7395588925387138,"R":0.39699671515720314,"B":0.4509619896762083},
   "recent_events": [
+    {"id":536935,"name":"New Year's Event | Standard (29.12.26)","date":"2026-12-29","format":"standard","points":6,"rank":[6,10],"deck":{"archetype":"Bant Airbending","colors":"WUG","type":"Combo"},"match_record":"2-2-0","game_record":"5-5-0"},
     {"id":534587,"name":"New Year's Event | Pioneer (24.12.26)","date":"2026-12-24","format":"pioneer","points":6,"rank":[5,10],"deck":{"archetype":"Simic Scapeshift","colors":"UG","type":"Combo"},"match_record":"2-2-0","game_record":"6-5-0"},
     {"id":533499,"name":"Daily | Standard (22.12.26)","date":"2026-12-22","format":"standard","points":6,"rank":[2,4],"deck":{"archetype":"Quintorius Combo","colors":"WURG","type":"Combo"},"match_record":"2-1-0","game_record":"5-2-0"},
     {"id":530666,"name":"Chaos Pioneer (17.12.26)","date":"2026-12-17","format":"pioneer","points":9,"rank":[1,10],"deck":{"archetype":"Chaos","colors":"WUBRG","type":null},"match_record":"3-1-0","game_record":"6-5-0"},
@@ -152,8 +153,8 @@
     {"id":74627,"date":"2024-03-28","format":"pioneer","points":3,"rank":[8,9],"deck":{"archetype":"Izzet Creativity","colors":"UR","type":"Combo"}},
     {"id":72686,"date":"2024-03-21","format":"pioneer","points":7,"rank":[4,12],"deck":{"archetype":"Azorius Control","colors":"WU","type":"Control"}}
   ],
-  "events_count": 147,
-  "match_played": 579,
-  "match_wins": 306,
-  "favorite_format": ["pioneer", 0.6666666666666666]
+  "events_count": 148,
+  "match_played": 583,
+  "match_wins": 308,
+  "favorite_format": ["pioneer", 0.6621621621621622]
 }

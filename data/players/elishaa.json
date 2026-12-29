@@ -2,8 +2,9 @@
   "guid": "b5786a16-feda-4ed5-a341-91c35f0226db",
   "id": "elishaa",
   "display_name": "Shametko Liza",
-  "color_stats": {"U":0.8245614035087719,"R":1,"W":0.03508771929824561,"B":0.03508771929824561,"G":0.03508771929824561},
+  "color_stats": {"R":1,"U":0.7014925373134329,"W":0.029850746268656716,"B":0.029850746268656716,"G":0.029850746268656716},
   "recent_events": [
+    {"id":536935,"name":"New Year's Event | Standard (29.12.26)","date":"2026-12-29","format":"standard","points":9,"rank":[4,10],"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"},"match_record":"3-1-0","game_record":"7-4-0"},
     {"id":534587,"name":"New Year's Event | Pioneer (24.12.26)","date":"2026-12-24","format":"pioneer","points":3,"rank":[8,10],"deck":{"archetype":"Izzet Aggro","colors":"UR","type":"Aggro"},"match_record":"1-3-0","game_record":"4-6-0"},
     {"id":523087,"name":"Daily | Pioneer (10.12.26)","date":"2026-12-10","format":"pioneer","points":3,"rank":[8,9],"deck":{"archetype":"Izzet Aggro","colors":"UR","type":"Aggro"},"match_record":"1-3-0","game_record":"3-6-0"},
     {"id":523083,"name":"Daily | Standard (08.12.26)","date":"2026-12-08","format":"standard","points":9,"rank":[1,7],"deck":{"archetype":"Mono-Red Aggro","colors":"R","type":"Aggro"},"match_record":"3-0-0","game_record":"6-1-0"},
@@ -17,8 +18,8 @@
     {"id":398594,"name":"Daily | Pioneer (22.01.26)","date":"2026-01-22","format":"pioneer","points":3,"rank":[7,8],"deck":{"archetype":"Izzet Aggro","colors":"UR","type":"Aggro"},"match_record":"1-2-0","game_record":"4-4-0"},
     {"id":395512,"name":"Daily | Pioneer (08.01.26)","date":"2026-01-08","format":"pioneer","points":0,"rank":[9,9],"deck":{"archetype":"Izzet Aggro","colors":"UR","type":"Aggro"},"match_record":"0-4-0","game_record":"2-8-0"}
   ],
-  "events_count": 12,
-  "match_played": 43,
-  "match_wins": 15,
-  "favorite_format": ["pioneer", 0.9166666666666666]
+  "events_count": 13,
+  "match_played": 47,
+  "match_wins": 18,
+  "favorite_format": ["pioneer", 0.8461538461538461]
 }

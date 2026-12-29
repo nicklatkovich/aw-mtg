@@ -2,8 +2,9 @@
   "guid": "28e086b4-9b7f-417a-b115-a174cd9056cc",
   "id": "hogar",
   "display_name": "Korol Igor",
-  "color_stats": {"B":1,"G":0.46153846153846156,"W":0.7692307692307692,"R":0.7692307692307692},
+  "color_stats": {"W":0.7857142857142858,"B":1,"R":0.7857142857142858,"G":0.4285714285714286},
   "recent_events": [
+    {"id":536935,"name":"New Year's Event | Standard (29.12.26)","date":"2026-12-29","format":"standard","points":3,"rank":[9,10],"deck":{"archetype":"Mardu Raise the Past","colors":"WBR","type":"Combo"},"match_record":"1-3-0","game_record":"2-7-0"},
     {"id":347002,"name":"Summer League 2025 | Pauper #9","date":"2025-07-30","format":"pauper","points":3,"rank":[18,19],"deck":{"archetype":"Golgari Saprolings","colors":"BG","type":null},"match_record":"1-3-0","game_record":"4-7-0"},
     {"id":342695,"name":"Summer League 2025 | Pauper #8","date":"2025-07-23","format":"pauper","points":3,"rank":[14,20],"deck":{"archetype":"Golgari Saprolings","colors":"BG","type":null},"match_record":"1-3-0","game_record":"2-6-0"},
     {"id":342694,"name":"Summer League 2025 | Standard #8","date":"2025-07-22","format":"standard","points":3,"rank":[13,15],"deck":{"archetype":"Mardu Raise the Past","colors":"WBR","type":"Combo"},"match_record":"1-3-0","game_record":"4-7-0"},
@@ -19,8 +20,8 @@
     {"id":307313,"name":"Daily | Standard (13.05)","date":"2025-05-13","format":"standard","points":3,"rank":[15,17],"deck":{"archetype":"Boros Raise the Past","colors":"WR","type":"Combo"},"match_record":"1-3-0","game_record":"4-7-0"},
     {"id":303479,"name":"Daily | Standard (06.05)","date":"2025-05-06","format":"standard","points":6,"rank":[7,11],"deck":{"archetype":"Boros Raise the Past","colors":"WR","type":"Combo"},"match_record":"2-2-0","game_record":"4-4-0"}
   ],
-  "events_count": 14,
-  "match_played": 55,
-  "match_wins": 20,
-  "favorite_format": ["standard", 0.6428571428571429]
+  "events_count": 15,
+  "match_played": 59,
+  "match_wins": 21,
+  "favorite_format": ["standard", 0.6666666666666666]
 }
