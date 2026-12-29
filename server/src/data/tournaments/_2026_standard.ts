@@ -3,6 +3,54 @@ import { Tournament } from '../data.types';
 
 export const _2026_standard: Tournament[] = [
   {
+    id: 536935,
+    format: Format.STANDARD,
+    name: "New Year's Event | Standard (29.12.26)",
+    date: '2026-12-29',
+    standings: [
+      { player: 'K1ppy', rank: 1, deck: 'Boros Mice', points: 12, mp: 4, mw: 4, match_record: '4-0-0', game_record: '8-1-0' },
+      { player: 'SoXa', rank: 2, deck: 'Gruul Delirium', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-4-0' },
+      { player: 'BRV', rank: 3, deck: 'Izzet Aggro', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-4-0' },
+      { player: 'Elishaa', rank: 4, deck: 'Mono-Red Aggro', points: 9, mp: 4, mw: 3, match_record: '3-1-0', game_record: '7-4-0' },
+      { player: 'Ayyyvan', rank: 5, deck: 'Azorius Tempo', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: 'NickLatkovich', rank: 6, deck: 'Bant Airbending', points: 6, mp: 4, mw: 2, match_record: '2-2-0', game_record: '5-5-0' },
+      { player: 'vladislavyurel', rank: 7, deck: 'Izzet Elementals', points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '4-6-0' },
+      { player: 'ykcyc', rank: 8, deck: 'Mono-Red Aggro', points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '5-7-0' },
+      { player: 'Hogar', rank: 9, deck: 'Mardu Raise the Past', points: 3, mp: 4, mw: 1, match_record: '1-3-0', game_record: '2-7-0' },
+      { player: 'Sergey', rank: 10, deck: 'Rakdos Goblins', points: 0, mp: 4, mw: 0, match_record: '0-4-0', game_record: '1-8-0' },
+    ],
+    rounds: [
+      [
+        { players: ['Ayyyvan', 'ykcyc'], winner: 1, record: '2-1-0' },
+        { players: ['Hogar', 'vladislavyurel'], winner: 2, record: '2-0-0' },
+        { players: ['NickLatkovich', 'K1ppy'], winner: 2, record: '2-0-0' },
+        { players: ['Sergey', 'SoXa'], winner: 2, record: '2-0-0' },
+        { players: ['Elishaa', 'BRV'], winner: 2, record: '2-1-0' },
+      ],
+      [
+        { players: ['K1ppy', 'Sergey'], winner: 1, record: '2-0-0' },
+        { players: ['BRV', 'SoXa'], winner: 2, record: '2-1-0' },
+        { players: ['Ayyyvan', 'vladislavyurel'], winner: 1, record: '2-0-0' },
+        { players: ['ykcyc', 'Elishaa'], winner: 2, record: '2-1-0' },
+        { players: ['Hogar', 'NickLatkovich'], winner: 2, record: '2-0-0' },
+      ],
+      [
+        { players: ['SoXa', 'vladislavyurel'], winner: 1, record: '2-1-0' },
+        { players: ['Ayyyvan', 'K1ppy'], winner: 2, record: '2-0-0' },
+        { players: ['Elishaa', 'Sergey'], winner: 1, record: '2-0-0' },
+        { players: ['NickLatkovich', 'BRV'], winner: 2, record: '2-1-0' },
+        { players: ['Hogar', 'ykcyc'], winner: 1, record: '2-1-0' },
+      ],
+      [
+        { players: ['SoXa', 'K1ppy'], winner: 2, record: '2-1-0' },
+        { players: ['BRV', 'Hogar'], winner: 1, record: '2-0-0' },
+        { players: ['Elishaa', 'Ayyyvan'], winner: 1, record: '2-1-0' },
+        { players: ['NickLatkovich', 'vladislavyurel'], winner: 1, record: '2-1-0' },
+        { players: ['ykcyc', 'Sergey'], winner: 1, record: '2-1-0' },
+      ],
+    ],
+  },
+  {
     id: 533499,
     format: Format.STANDARD,
     name: 'Daily | Standard (22.12.26)',

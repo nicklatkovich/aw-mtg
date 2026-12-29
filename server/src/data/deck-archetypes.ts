@@ -233,6 +233,7 @@ export const ARCHETYPES = {
   'Sultai Rona Combo': ['UBG', DeckType.COMBO],
   'Sultai Lotus Field': ['UBG', DeckType.COMBO],
   // UR
+  'Izzet Elementals': ['UR', DeckType.TEMPO],
   'Izzet Mission': ['UR', DeckType.TEMPO],
   'Izzet Phoenix': ['UR', DeckType.TEMPO],
   'Izzet Monument': ['UR', DeckType.MIDRANGE],
